@@ -29,3 +29,4 @@ I used this to see all the ways to define functions:
 https://www.dyalog.com/uploads/documents/Papers/dfns.pdf
 
 How to define conditionals:
+https://stackoverflow.com/questions/15752895/conditional-function-in-apl?noredirect=1&lq=1
