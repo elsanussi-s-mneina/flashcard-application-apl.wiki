@@ -19,5 +19,13 @@ This was more useful to figure out how to define functions:
 
 https://www.youtube.com/watch?v=PlM9BXfu7UY
 
+### 2019-07-19
+
 This was a good introduction:
 https://www.youtube.com/watch?v=D1keX9cXmN4&list=PL1955671BD6E21548&index=1
+
+
+I used this to see all the ways to define functions:
+https://www.dyalog.com/uploads/documents/Papers/dfns.pdf
+
+How to define conditionals:
