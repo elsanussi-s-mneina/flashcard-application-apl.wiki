@@ -15,3 +15,9 @@ I used the following to figure out how to define a function:
 
 http://microapl.com/apl/APL1_2.PDF
 
+This was more useful to figure out how to define functions:
+
+https://www.youtube.com/watch?v=PlM9BXfu7UY
+
+This was a good introduction:
+https://www.youtube.com/watch?v=D1keX9cXmN4&list=PL1955671BD6E21548&index=1
